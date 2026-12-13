@@ -1,17 +1,12 @@
 # Henrik Reinstädtler
 
-[![Email](https://img.shields.io/badge/Email-informatik.uni--heidelberg.de-B51F29?style=flat-square&logo=minutemailer&logoColor=white)](mailto:henrik.reinstaedtler@informatik.uni-heidelberg.de)
-[![Affiliation](https://img.shields.io/badge/Post--Doc-Heidelberg_University-B51F29?style=flat-square)](https://ae.ifi.uni-heidelberg.de/)
-
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat-square&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=CiZUVogAAAAJ&hl=de)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/henrixapp)
 
 
-I am a Post-Doc in the **Algorithm Engineering** group at **Heidelberg University**. My current research focuses on scalable algorithms for **$b$-matchings in hypergraphs**, as well as dynamic graph orientations, computational geometry, and similarity search.
-
 ### Experience
 
-- **Academic Worker (since 2026: Post-Doctoral Researcher)** — Algorithm Engineering Group, Heidelberg University *(2023 – present)*
+- **Academic Worker (since 2026: Post-Doctoral Researcher)** — Algorithm Engineering Group, Heidelberg University *(2023 – 2026)*
 - **Software Engineering Intern** — **Meta**, Mobile Product Runtime Team, London *(June 2025 – September 2025)*
 - **Software Engineering Intern** — **YouTube Knowledge**, Paris *(August 2022 – November 2022)*
 
