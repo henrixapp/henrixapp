@@ -3,9 +3,10 @@
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat-square&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=CiZUVogAAAAJ&hl=de)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/henrixapp)
 
+I am currently working as AI Developer Technology Engineer at NVIDIA. The views and opinions expressed in this account are those of my own and do not represent those of my employer, NVIDIA.
 
 ### Experience
-
+- **AI Developer Technology Engineer** — NVIDIA *since 2026*
 - **Academic Worker (since 2026: Post-Doctoral Researcher)** — Algorithm Engineering Group, Heidelberg University *(2023 – 2026)*
 - **Software Engineering Intern** — **Meta**, Mobile Product Runtime Team, London *(June 2025 – September 2025)*
 - **Software Engineering Intern** — **YouTube Knowledge**, Paris *(August 2022 – November 2022)*
